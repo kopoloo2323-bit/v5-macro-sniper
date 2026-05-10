@@ -1,0 +1,209 @@
+{"timestamp": 1778252576.2388136, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778252576.241712, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778252692.6990972, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778252719.9138968, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 27214.99, "status": "SUCCESS"}
+{"timestamp": 1778252829.7273755, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778252829.9614112, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 234.24, "status": "SUCCESS"}
+{"timestamp": 1778254772.5305977, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778254772.7568746, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 226.47, "status": "SUCCESS"}
+{"timestamp": 1778254783.035629, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778254783.0377617, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778266077.2447555, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.17, "status": "SUCCESS"}
+{"timestamp": 1778266077.245097, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778266077.5175834, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 273.02, "status": "SUCCESS"}
+{"timestamp": 1778266077.5252755, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778266077.5274732, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778284863.19462, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.28, "status": "SUCCESS"}
+{"timestamp": 1778284863.194938, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778284904.428232, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 41234.12, "status": "SUCCESS"}
+{"timestamp": 1778308978.3938956, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.13, "status": "SUCCESS"}
+{"timestamp": 1778308978.3943176, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778308979.815424, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1421.68, "status": "SUCCESS"}
+{"timestamp": 1778308990.845178, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778308990.8472373, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309015.6973045, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778309015.6975753, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778309017.117678, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1420.53, "status": "SUCCESS"}
+{"timestamp": 1778309028.3310018, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309028.3331056, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309045.5426207, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.19, "status": "SUCCESS"}
+{"timestamp": 1778309045.5429022, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778309046.6325905, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1090.19, "status": "SUCCESS"}
+{"timestamp": 1778309054.7316127, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309054.733672, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309384.001353, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.27, "status": "SUCCESS"}
+{"timestamp": 1778309384.0016768, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778309384.5336099, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 532.69, "status": "SUCCESS"}
+{"timestamp": 1778309393.1252544, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309393.1275373, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309424.2037532, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778309424.2040317, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778309424.7431219, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 539.53, "status": "SUCCESS"}
+{"timestamp": 1778309433.089633, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309433.0917232, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309672.8664598, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778309672.8667326, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778309674.7473428, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1881.04, "status": "SUCCESS"}
+{"timestamp": 1778309685.8278909, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309685.8300965, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778309905.9906921, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778309905.9910383, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.11, "status": "SUCCESS"}
+{"timestamp": 1778309906.551357, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 560.87, "status": "SUCCESS"}
+{"timestamp": 1778309922.8150175, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778309922.8171456, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778310486.2552006, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778310486.2555668, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778310487.1046283, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 849.61, "status": "SUCCESS"}
+{"timestamp": 1778310497.4471772, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778310497.4496312, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778310669.4357853, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778310669.4360597, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778310669.9303224, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 494.71, "status": "SUCCESS"}
+{"timestamp": 1778311146.2117133, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778311146.2120395, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778311147.4013102, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1189.78, "status": "SUCCESS"}
+{"timestamp": 1778311170.9281573, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778311170.92843, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778311171.7795923, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 851.62, "status": "SUCCESS"}
+{"timestamp": 1778311179.634701, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778311179.6366751, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778311315.2998505, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778311315.300136, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778311316.156374, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 856.69, "status": "SUCCESS"}
+{"timestamp": 1778311326.926164, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778311326.928761, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778311810.702853, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778311810.703181, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778311811.5891156, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 886.47, "status": "SUCCESS"}
+{"timestamp": 1778311831.8337193, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.01, "status": "SUCCESS"}
+{"timestamp": 1778311831.8361628, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778311891.7699184, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778311891.7702603, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778311892.2680874, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 498.33, "status": "SUCCESS"}
+{"timestamp": 1778311901.5167577, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778311901.5191882, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778312382.2853243, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.17, "status": "SUCCESS"}
+{"timestamp": 1778312382.285654, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778312382.7818472, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 496.72, "status": "SUCCESS"}
+{"timestamp": 1778312393.1329508, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778312393.1351457, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778312566.863554, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778312566.8638604, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778312568.232898, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1369.52, "status": "SUCCESS"}
+{"timestamp": 1778312577.2284532, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778312577.230842, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778312618.8636754, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 1.59, "status": "SUCCESS"}
+{"timestamp": 1778312665.2323816, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778312665.2335281, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 1.0, "status": "SUCCESS"}
+{"timestamp": 1778312665.235175, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 3.13, "status": "SUCCESS"}
+{"timestamp": 1778312679.7753987, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.19, "status": "SUCCESS"}
+{"timestamp": 1778312679.7764354, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.9, "status": "SUCCESS"}
+{"timestamp": 1778312697.784889, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 18009.87, "status": "SUCCESS"}
+{"timestamp": 1778312739.9208763, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.33, "status": "SUCCESS"}
+{"timestamp": 1778312739.9219213, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.86, "status": "SUCCESS"}
+{"timestamp": 1778312757.9313154, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 18010.97, "status": "SUCCESS"}
+{"timestamp": 1778313431.3288352, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.25, "status": "SUCCESS"}
+{"timestamp": 1778313431.329088, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.11, "status": "SUCCESS"}
+{"timestamp": 1778313899.8661804, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.28, "status": "SUCCESS"}
+{"timestamp": 1778313899.8665032, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.11, "status": "SUCCESS"}
+{"timestamp": 1778314146.2304332, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 246364.72, "status": "SUCCESS"}
+{"timestamp": 1778317708.8972385, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.2, "status": "SUCCESS"}
+{"timestamp": 1778317708.8986673, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.17, "status": "SUCCESS"}
+{"timestamp": 1778317709.6281493, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 731.14, "status": "SUCCESS"}
+{"timestamp": 1778317728.7925792, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778317728.7966948, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778317759.33905, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778317759.3393414, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778317761.0414233, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1702.55, "status": "SUCCESS"}
+{"timestamp": 1778317768.668183, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778317768.6713254, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778318654.4396887, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778318654.4399576, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.07, "status": "SUCCESS"}
+{"timestamp": 1778318655.3477426, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 908.22, "status": "SUCCESS"}
+{"timestamp": 1778318665.3666027, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778318665.368696, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778318695.2865026, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778318695.286853, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778318697.5269132, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 2240.58, "status": "SUCCESS"}
+{"timestamp": 1778318706.246553, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778318706.2486327, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778320415.959304, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778320415.9596474, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778320416.8490644, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 889.97, "status": "SUCCESS"}
+{"timestamp": 1778320425.4893217, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778320425.4922638, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778321316.684219, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778321316.6844957, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778321317.1835802, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 499.53, "status": "SUCCESS"}
+{"timestamp": 1778321327.1965985, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778321327.1987033, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778321477.4938705, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 557.09, "status": "SUCCESS"}
+{"timestamp": 1778321477.4943972, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.26, "status": "SUCCESS"}
+{"timestamp": 1778321661.5604582, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 489.47, "status": "SUCCESS"}
+{"timestamp": 1778321661.5608478, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778321892.545012, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 231474.18, "status": "SUCCESS"}
+{"timestamp": 1778322179.3670833, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 877.36, "status": "SUCCESS"}
+{"timestamp": 1778322179.367491, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778322410.344527, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 231854.96, "status": "SUCCESS"}
+{"timestamp": 1778322796.8281052, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 492.34, "status": "SUCCESS"}
+{"timestamp": 1778322796.8285031, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778323032.1895306, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 235853.94, "status": "SUCCESS"}
+{"timestamp": 1778324533.445648, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 522.67, "status": "SUCCESS"}
+{"timestamp": 1778324533.4460678, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778324717.7800727, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 494.81, "status": "SUCCESS"}
+{"timestamp": 1778324717.7805252, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.18, "status": "SUCCESS"}
+{"timestamp": 1778324948.4666386, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 231181.54, "status": "SUCCESS"}
+{"timestamp": 1778325489.9414802, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778325489.941774, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.08, "status": "SUCCESS"}
+{"timestamp": 1778325490.973735, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1032.43, "status": "SUCCESS"}
+{"timestamp": 1778325511.5628138, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778325511.5661612, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778325518.9978614, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 521.35, "status": "SUCCESS"}
+{"timestamp": 1778325518.9983513, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.24, "status": "SUCCESS"}
+{"timestamp": 1778325748.0558734, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 229579.53, "status": "SUCCESS"}
+{"timestamp": 1778339597.3351684, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.14, "status": "SUCCESS"}
+{"timestamp": 1778339597.3355408, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778339597.8472161, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 512.21, "status": "SUCCESS"}
+{"timestamp": 1778339608.3376393, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778339608.3400455, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778343821.3729012, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778343821.373239, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778343822.7689621, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1396.23, "status": "SUCCESS"}
+{"timestamp": 1778343836.9080162, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778343836.9106205, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778344804.3014138, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.15, "status": "SUCCESS"}
+{"timestamp": 1778344804.3016942, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778344804.835219, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 533.99, "status": "SUCCESS"}
+{"timestamp": 1778344831.184011, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778344831.185881, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778344911.4838371, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778344911.484124, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.09, "status": "SUCCESS"}
+{"timestamp": 1778344912.87633, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1392.67, "status": "SUCCESS"}
+{"timestamp": 1778344922.78412, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778344922.7863262, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778345371.526905, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 546.67, "status": "SUCCESS"}
+{"timestamp": 1778345371.527425, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.2, "status": "SUCCESS"}
+{"timestamp": 1778348258.8855586, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778348258.885938, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.11, "status": "SUCCESS"}
+{"timestamp": 1778348260.2788365, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 1393.46, "status": "SUCCESS"}
+{"timestamp": 1778348270.940456, "layer": "test_layer", "event": "test_sync", "duration_ms": 0.0, "status": "SUCCESS"}
+{"timestamp": 1778348270.9426174, "layer": "test_layer", "event": "test_async_fail", "duration_ms": 0.01, "status": "ERROR", "error": "Boom"}
+{"timestamp": 1778389639.152201, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.34, "status": "SUCCESS"}
+{"timestamp": 1778389639.1526172, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.13, "status": "SUCCESS"}
+{"timestamp": 1778389927.784342, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.3, "status": "SUCCESS"}
+{"timestamp": 1778389927.7861094, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.3, "status": "SUCCESS"}
+{"timestamp": 1778390273.9613712, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.2, "status": "SUCCESS"}
+{"timestamp": 1778390273.9615943, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778390522.0894048, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 248128.39, "status": "SUCCESS"}
+{"timestamp": 1778390601.3678446, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.2, "status": "SUCCESS"}
+{"timestamp": 1778390601.3680978, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.12, "status": "SUCCESS"}
+{"timestamp": 1778390856.9529707, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 255585.5, "status": "SUCCESS"}
+{"timestamp": 1778397831.6808343, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.28, "status": "SUCCESS"}
+{"timestamp": 1778397831.6812265, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.16, "status": "SUCCESS"}
+{"timestamp": 1778398014.1495378, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.21, "status": "SUCCESS"}
+{"timestamp": 1778398014.1497843, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.1, "status": "SUCCESS"}
+{"timestamp": 1778398244.9757538, "layer": "orchestrator", "event": "execute_macro_cycle", "duration_ms": 230826.59, "status": "SUCCESS"}
+{"timestamp": 1778421170.6321282, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 501.13, "status": "SUCCESS"}
+{"timestamp": 1778421170.6326206, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.17, "status": "SUCCESS"}
+{"timestamp": 1778421638.3281968, "layer": "portfolio", "event": "sync_live_positions", "duration_ms": 0.22, "status": "SUCCESS"}
+{"timestamp": 1778421638.3284414, "layer": "portfolio", "event": "cancel_stagnant_orders", "duration_ms": 0.11, "status": "SUCCESS"}

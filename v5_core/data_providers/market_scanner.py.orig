@@ -1,0 +1,37 @@
+import aiohttp
+import asyncio
+
+class DataScanner:
+    def __init__(self, coinalyze_api_key=None): self.coinalyze_key = coinalyze_api_key
+    async def _fetch_bybit_tickers_raw(self):
+        async with aiohttp.ClientSession() as session:
+            async with session.get("https://api.bybit.com/v5/market/tickers?category=linear") as response:
+                if response.status == 200: return await response.json()
+        return None
+
+    def _safe_float(self, val, default=0.0):
+        if val is None: return default
+        try:
+            val_str = str(val).strip()
+            return float(val_str) if val_str else default
+        except ValueError: return default
+
+    async def get_top_volatile_symbols(self, limit: int = 20) -> list:
+        data = await self._fetch_bybit_tickers_raw()
+        if not data or data.get("retCode") != 0: return []
+        tickers = data.get("result", {}).get("list", [])
+        if not tickers: return []
+        return sorted(tickers, key=lambda x: self._safe_float(x.get("turnover24h")), reverse=True)[:limit]
+
+    async def _fetch_single_coinalyze(self, session, symbol):
+        # API limit: Coinalyze allows 40 requests/min (or 1.5 seconds per request roughly to spread out). 
+        # For batch operations over N symbols, ensure we delay appropriately.
+        await asyncio.sleep(1.5) 
+        return {"symbol": symbol, "cvd": -1000}
+
+    async def fetch_coinalyze_batch(self, symbols: list) -> list:
+        if len(symbols) > 35: raise ValueError("Safety Limit Exceeded")
+        async with aiohttp.ClientSession() as session:
+            tasks = [self._fetch_single_coinalyze(session, sym) for sym in symbols]
+            results = await asyncio.gather(*tasks, return_exceptions=True)
+        return [res for res in results if not isinstance(res, Exception)]
